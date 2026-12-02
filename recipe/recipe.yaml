@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.12.4"
+  version: "3.12.5"
 
 package:
   name: bitarray
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/b/bitarray/bitarray-${{ version }}.tar.gz
-  sha256: 1f8bdf27eea32ab5783e32d3df105bab429e8097adc95d6307635238cfb5d366
+  sha256: b0383158d7cbbf5268b5a1eec299c86333e8b0bb0e71cc9be808a75702942f61
 
 build:
-  number: 1
+  number: 0
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
 requirements:
